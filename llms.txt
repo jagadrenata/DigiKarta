@@ -10,6 +10,8 @@ DigiKarta menyediakan layanan:
 - Integrasi payment gateway
 - Dashboard admin & user
 - Website custom responsive
+- Software development (sistem kasir, dashboard, inventori)
+- Digital marketing & SEO
 - Domain & hosting
 - SEO dasar
 
@@ -38,17 +40,18 @@ WhatsApp:
 https://wa.me/6288989546234
 
 Email:
-mailto:jagadrenata001@gmail.com
+mailto:halo@digikarta.id
 
 Website:
-https://digikarta.web.id
+https://digikarta.id
 
 ## Important Pages
 
-- https://digikarta.web.id/#fitur
-- https://digikarta.web.id/#harga
-- https://digikarta.web.id/#cara-order
-- https://digikarta.web.id/#kontak
+- https://digikarta.id/#fitur
+- https://digikarta.id/#harga
+- https://digikarta.id/proyek.html
+- https://digikarta.id/#cara-order
+- https://digikarta.id/#kontak
 
 ## Keywords
 

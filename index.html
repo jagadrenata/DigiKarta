@@ -5,12 +5,12 @@
     {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
-        "@id": "https://digikarta.web.id/#business",
+        "@id": "https://digikarta.id/#business",
         "name": "DigiKarta",
-        "image": "https://digikarta.web.id/og-image.jpg",
-        "url": "https://digikarta.web.id",
+        "image": "https://digikarta.id/og-image.jpg",
+        "url": "https://digikarta.id",
         "telephone": "+6288989546234",
-        "email": "halo@digikarta.web.id",
+        "email": "halo@digikarta.id",
         "description": "DigiKarta adalah jasa pembuatan website profesional untuk UMKM dan bisnis di Indonesia.",
         "priceRange": "Rp4.000.000 - Rp6.000.000",
         "address": {
@@ -24,7 +24,7 @@
             "name": "Indonesia"
         },
         "sameAs": [
-            "https://instagram.com/digikarta.web.id"
+            "https://instagram.com/digikarta.id"
         ],
         "contactPoint": {
             "@type": "ContactPoint",
@@ -41,13 +41,13 @@
     {
         "@context": "https://schema.org",
         "@type": "Service",
-        "@id": "https://digikarta.web.id/#service",
+        "@id": "https://digikarta.id/#service",
         "serviceType": "Jasa Pembuatan Website UMKM",
         "name": "Jasa Website DigiKarta",
         "provider": {
             "@type": "LocalBusiness",
             "name": "DigiKarta",
-            "url": "https://digikarta.web.id"
+            "url": "https://digikarta.id"
         },
         "areaServed": {
             "@type": "Country",
@@ -64,7 +64,7 @@
             "price": "4000000",
             "priceCurrency": "IDR",
             "availability": "https://schema.org/InStock",
-            "url": "https://digikarta.web.id/#harga"
+            "url": "https://digikarta.id/#harga"
         },
         {
             "@type": "Offer",
@@ -72,7 +72,7 @@
             "price": "6000000",
             "priceCurrency": "IDR",
             "availability": "https://schema.org/InStock",
-            "url": "https://digikarta.web.id/#harga"
+            "url": "https://digikarta.id/#harga"
         }],
         "description": "Layanan pembuatan website modern dengan payment gateway, dashboard admin, e-commerce, domain, hosting, dan SEO dasar."
     }
@@ -85,117 +85,179 @@
     <meta name="keywords" content="jasa website umkm, pembuatan website murah, website toko online, payment gateway umkm, dashboard admin, desain website custom, DigiKarta, Digital Yogyakarta, Solusi Teknologi Digital Yogyakarta, DigiKarta solusi teknologi">
     <link rel="icon" href="/images/favicon.ico">
     <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-    <meta name="author" content="DigiKarta" <link rel="canonical" href="https://digikarta.web.id/">
+    <meta name="author" content="DigiKarta">
+    <link rel="canonical" href="https://digikarta.id/">
     <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
-    <meta name="theme-color" content="#A67B5B">>
+    <meta name="theme-color" content="#A67B5B">
     <meta name="robots" content="index, follow">
     <meta property="og:locale" content="id_ID">
     <meta name="geo.region" content="ID-YO">
     <meta name="geo.placename" content="Yogyakarta">
-    <meta name="language" content="Indonesian">
     <meta name="language" content="Indonesian">
     <title>DigiKarta | Solusi Website Profesional di Yogyakarta | Jasa pembuatan website murah</title>
     
     <meta property="og:title" content="DigiKarta | Solusi Website Profesional di Yogyakarta | jasa pembuatan website">
     <meta property="og:description" content="Jasa pembuatan website UMKM modern dengan payment gateway, dashboard admin, domain & hosting included.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://digikarta.web.id/">
-    <meta property="og:image" content="https://digikarta.web.id/images/og-image.jpg">
+    <meta property="og:url" content="https://digikarta.id/">
+    <meta property="og:image" content="https://digikarta.id/images/og-image.jpg">
     
     <meta name="twitter:card" content="summary_large_image">
     
+    <script>document.documentElement.classList.add('js');</script>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Custom CSS override untuk warna coklat susu / cream -->
     <style>
-        * {
-            scroll-behavior: smooth;
+        :root {
+            --cream: #FFF9F0;
+            --cream-deep: #FFF5EA;
+            --surface: #FFFFFF;
+            --ink: #3E2A1F;
+            --coffee: #5C3E1F;
+            --accent: #8B5E3C;
+            --accent-hover: #744B2D;
+            --sand: #D2B48C;
+            --sand-light: #EBD5B3;
+            --line: rgba(210, 180, 140, 0.35);
+            --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+            --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+            --shadow-warm: 0 10px 30px -12px rgba(92, 62, 31, 0.18), 0 4px 10px -4px rgba(92, 62, 31, 0.08);
         }
-        
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 5rem;
+        }
+
         body {
             background: linear-gradient(135deg, #FFF9F0 0%, #FFF5EA 50%, #FFF9F0 100%);
             font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
         }
-        
+
+        ::selection {
+            background: var(--sand-light);
+            color: var(--ink);
+        }
+
+        :focus-visible {
+            outline: 3px solid rgba(166, 123, 91, 0.55);
+            outline-offset: 3px;
+            border-radius: 6px;
+        }
+
         /* Warna tema: coklat susu, cream, aksen coklat hangat */
-        .bg-cream {
-            background-color: #FFF9F0;
+        .bg-cream { background-color: #FFF9F0; }
+        .bg-milktea { background-color: #D2B48C; }
+        .bg-coklat-muda { background-color: #C4A27A; }
+        .text-coklat { color: #5C3E1F; }
+        .text-coklat-tua { color: #3E2A1F; }
+        .border-coklat-muda { border-color: #D2B48C; }
+        .hover\:bg-coklat-muda:hover { background-color: #B8956E; }
+
+        .btn-primary,
+        .btn-secondary,
+        .btn-whatsapp {
+            transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease, transform 160ms var(--ease-out), box-shadow 160ms ease;
+            will-change: transform;
         }
-        
-        .bg-milktea {
-            background-color: #D2B48C;
-        }
-        
-        .bg-coklat-muda {
-            background-color: #C4A27A;
-        }
-        
-        .text-coklat {
-            color: #5C3E1F;
-        }
-        
-        .text-coklat-tua {
-            color: #3E2A1F;
-        }
-        
-        .border-coklat-muda {
-            border-color: #D2B48C;
-        }
-        
-        .hover\:bg-coklat-muda:hover {
-            background-color: #B8956E;
-        }
-        
+
         .btn-primary {
-            background-color: #A67B5B;
-            transition: all 0.2s ease;
+            background-color: var(--accent);
+            color: #fff;
+            box-shadow: 0 8px 18px -8px rgba(92, 62, 31, 0.55);
         }
-        
-        .btn-primary:hover {
-            background-color: #8B5E3C;
-            transform: translateY(-2px);
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--coffee);
+            border: 1px solid var(--sand);
         }
-        
+
+        .btn-whatsapp {
+            background-color: #157347;
+            color: #fff;
+            box-shadow: 0 8px 18px -8px rgba(21, 115, 71, 0.6);
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .btn-primary:hover {
+                background-color: var(--accent-hover);
+                transform: translateY(-1px);
+                box-shadow: 0 12px 22px -10px rgba(92, 62, 31, 0.65);
+            }
+            .btn-secondary:hover {
+                background-color: #F5E6D3;
+                transform: translateY(-1px);
+            }
+            .btn-whatsapp:hover {
+                background-color: #11603B;
+                transform: translateY(-1px);
+            }
+        }
+
+        .btn-primary:active,
+        .btn-secondary:active,
+        .btn-whatsapp:active,
+        button[type="submit"]:active,
+        #menuBtn:active {
+            transform: scale(0.97);
+        }
+
         .card-hover {
-            transition: all 0.3s ease;
+            transition: transform 200ms var(--ease-out), box-shadow 200ms var(--ease-out), border-color 200ms ease;
         }
-        
-        .card-hover:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 20px 25px -12px rgba(0, 0, 0, 0.1);
+
+        @media (hover: hover) and (pointer: fine) {
+            .card-hover:hover {
+                transform: translateY(-3px);
+                border-color: rgba(166, 123, 91, 0.5);
+                box-shadow: 0 22px 34px -18px rgba(92, 62, 31, 0.28);
+            }
         }
-        
+
         .shadow-warm {
-            box-shadow: 0 10px 15px -3px rgba(92, 62, 31, 0.08), 0 4px 6px -2px rgba(92, 62, 31, 0.05);
+            box-shadow: var(--shadow-warm);
         }
-        
+
         /* Navbar scroll effect */
+        #navbar {
+            transition: background-color 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+        }
+
         .nav-scrolled {
-            background-color: rgba(255, 249, 240, 0.95);
+            background-color: rgba(255, 249, 240, 0.96);
             backdrop-filter: blur(10px);
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-            border-bottom: 1px solid rgba(210, 180, 140, 0.3);
+            box-shadow: 0 4px 20px rgba(92, 62, 31, 0.07);
+            border-bottom: 1px solid rgba(210, 180, 140, 0.35);
         }
-        
-        /* Animasi mobile menu */
-        .mobile-menu-enter {
-            max-height: 0;
+
+        /* Mobile menu: animasi tinggi memakai grid agar tidak perlu ukur JS */
+        #mobileMenu {
+            display: grid;
+            grid-template-rows: 0fr;
             opacity: 0;
+            visibility: hidden;
+            transition: grid-template-rows 240ms var(--ease-out), opacity 180ms ease, visibility 0s linear 240ms;
+        }
+        #mobileMenu > div {
             overflow: hidden;
-            transition: max-height 0.35s ease-out, opacity 0.2s ease;
         }
-        
-        .mobile-menu-enter-active {
-            max-height: 380px;
+        #mobileMenu.open {
+            grid-template-rows: 1fr;
             opacity: 1;
+            visibility: visible;
+            transition: grid-template-rows 240ms var(--ease-out), opacity 180ms ease, visibility 0s linear 0s;
         }
-        
+
         .highlight {
             position: relative;
             display: inline-block;
             z-index: 1;
         }
-        
+
         .highlight::before {
             content: "";
             position: absolute;
@@ -204,94 +266,86 @@
             bottom: 5px;
             height: 0.6em;
             z-index: -1;
-            
             background: url("images/highlight1.png") no-repeat center;
             background-size: 100% 100%;
         }
-        
-        /* Animasi fade in from bottom */
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-            
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-        
-        /* Animasi fade in from left */
-        @keyframes fadeInLeft {
-            from {
-                opacity: 0;
-                transform: translateX(-30px);
-            }
-            
-            to {
-                opacity: 1;
-                transform: translateX(0);
-            }
-        }
-        
-        /* Animasi fade in from right */
-        @keyframes fadeInRight {
-            from {
-                opacity: 0;
-                transform: translateX(30px);
-            }
-            
-            to {
-                opacity: 1;
-                transform: translateX(0);
-            }
-        }
-        
+
+        /* Reveal halus saat scroll: hanya opacity + 14px, sekali saja */
         .animate-on-scroll {
+            opacity: 1;
+        }
+
+        .js .animate-on-scroll {
             opacity: 0;
+            transform: translateY(14px);
         }
-        
-        .animate-on-scroll.animated {
-            animation-duration: 0.8s;
-            animation-fill-mode: forwards;
+
+        .js .animate-on-scroll.animated {
+            animation: revealUp 480ms var(--ease-out) var(--reveal-delay, 0ms) both;
         }
-        
-        .fade-in-up {
-            animation-name: fadeInUp;
+
+        @keyframes revealUp {
+            from { opacity: 0; transform: translateY(14px); }
+            to { opacity: 1; transform: translateY(0); }
         }
-        
-        .fade-in-left {
-            animation-name: fadeInLeft;
-        }
-        
+
+        /* Urutan masuk singkat, total tetap di bawah 300ms */
+        .delay-100 { --reveal-delay: 40ms; }
+        .delay-200 { --reveal-delay: 80ms; }
+        .delay-300 { --reveal-delay: 120ms; }
+        .delay-400 { --reveal-delay: 160ms; }
+        .delay-500 { --reveal-delay: 200ms; }
+        .delay-600 { --reveal-delay: 240ms; }
+
+        .fade-in-up,
+        .fade-in-left,
         .fade-in-right {
-            animation-name: fadeInRight;
+            --reveal-shift: 0;
         }
-        
-        /* Delay untuk animasi berurutan */
-        .delay-100 {
-            animation-delay: 0.1s;
+
+        .form-field {
+            width: 100%;
+            border: 1px solid #DCCBB8;
+            border-radius: 1rem;
+            padding: 0.75rem 1.25rem;
+            background: #FFFDF9;
+            color: var(--ink);
+            transition: border-color 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
         }
-        
-        .delay-200 {
-            animation-delay: 0.2s;
+        .form-field::placeholder { color: #9A8B7C; }
+        .form-field:focus {
+            outline: none;
+            border-color: var(--accent);
+            background: #fff;
+            box-shadow: 0 0 0 4px rgba(166, 123, 91, 0.18);
         }
-        
-        .delay-300 {
-            animation-delay: 0.3s;
-        }
-        
-        .delay-400 {
-            animation-delay: 0.4s;
-        }
-        
-        .delay-500 {
-            animation-delay: 0.5s;
-        }
-        
-        .delay-600 {
-            animation-delay: 0.6s;
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .js .animate-on-scroll {
+                opacity: 1 !important;
+                transform: none !important;
+                animation: none !important;
+            }
+            .card-hover,
+            .btn-primary,
+            .btn-secondary,
+            .btn-whatsapp,
+            .form-field,
+            #navbar,
+            #mobileMenu {
+                transition-duration: 1ms !important;
+            }
+            .card-hover:hover,
+            .btn-primary:hover,
+            .btn-secondary:hover,
+            .btn-whatsapp:hover,
+            .btn-primary:active,
+            .btn-secondary:active,
+            .btn-whatsapp:active,
+            button[type="submit"]:active {
+                transform: none;
+            }
         }
     </style>
 </head>
@@ -299,7 +353,7 @@
 <body class="text-coklat-tua">
     
     <!-- Navbar Component -->
-    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-cream/80 backdrop-blur-sm border-b border-coklat-muda/20 shadow-sm">
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-cream/80 backdrop-blur-sm border-b border-coklat-muda/20 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-16">
                 <!-- Logo -->
@@ -310,13 +364,14 @@
                     <a href="#home" class="text-coklat hover:text-[#8B5E3C] transition-colors font-medium">Beranda</a>
                     <a href="#fitur" class="text-coklat hover:text-[#8B5E3C] transition-colors font-medium">Fitur</a>
                     <a href="#harga" class="text-coklat hover:text-[#8B5E3C] transition-colors font-medium">Harga</a>
+                    <a href="proyek.html" class="text-coklat hover:text-[#8B5E3C] transition-colors font-medium">Proyek</a>
                     <a href="#cara-order" class="text-coklat hover:text-[#8B5E3C] transition-colors font-medium">Cara Order</a>
                     <a href="#kontak" class="text-coklat hover:text-[#8B5E3C] transition-colors font-medium">Kontak</a>
                 </div>
                 
                 <!-- Mobile menu button -->
                 <div class="md:hidden">
-                    <button id="menuBtn" class="text-coklat focus:outline-none" aria-label="Menu">
+                    <button id="menuBtn" class="text-coklat p-2 -mr-2 rounded-lg" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileMenu">
                         <svg id="menuIconOpen" class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
                         </svg>
@@ -328,13 +383,16 @@
             </div>
         </div>
         <!-- Mobile dropdown menu -->
-        <div id="mobileMenu" class="md:hidden bg-cream/95 backdrop-blur-sm border-t border-coklat-muda/20 overflow-hidden transition-all duration-300 max-h-0">
+        <div id="mobileMenu" class="md:hidden bg-cream/95 backdrop-blur-sm border-t border-coklat-muda/20" inert>
+            <div>
             <div class="px-4 pt-2 pb-4 space-y-2">
                 <a href="#home" class="block px-3 py-2 rounded-md text-coklat hover:bg-[#F5E6D3] transition-colors">Beranda</a>
                 <a href="#fitur" class="block px-3 py-2 rounded-md text-coklat hover:bg-[#F5E6D3] transition-colors">Fitur</a>
                 <a href="#harga" class="block px-3 py-2 rounded-md text-coklat hover:bg-[#F5E6D3] transition-colors">Harga</a>
+                <a href="proyek.html" class="block px-3 py-2 rounded-md text-coklat hover:bg-[#F5E6D3] transition-colors">Proyek</a>
                 <a href="#cara-order" class="block px-3 py-2 rounded-md text-coklat hover:bg-[#F5E6D3] transition-colors">Cara Order</a>
                 <a href="#kontak" class="block px-3 py-2 rounded-md text-coklat hover:bg-[#F5E6D3] transition-colors">Kontak</a>
+            </div>
             </div>
         </div>
     </nav>
@@ -346,8 +404,8 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-coklat-tua">Solusi <span class="highlight"> Website</span><span class="highlight"> Profesional</span> untuk UMKM</h1>
                 <p class="text-lg text-gray-600 mt-4 mb-6 max-w-xl md:mx-0 mx-auto">Jasa pembuatan website modern, dilengkapi Payment Gateway, Dashboard Admin & User, E-commerce lengkap, plus domain & hosting GRATIS. Harga ramah kantong.</p>
                 <div class="flex flex-wrap gap-4 justify-center md:justify-start">
-                    <a href="#kontak" class="btn-primary text-white px-6 py-3 rounded-lg font-semibold shadow-md inline-block">Konsultasi Gratis →</a>
-                    <a href="#harga" class="border border-[#C4A27A] text-coklat px-6 py-3 rounded-lg font-semibold hover:bg-[#F5E6D3] transition">Lihat Paket</a>
+                    <a href="#kontak" class="btn-primary px-6 py-3 rounded-lg font-semibold inline-block">Konsultasi Gratis →</a>
+                    <a href="#harga" class="btn-secondary px-6 py-3 rounded-lg font-semibold inline-block">Lihat Paket</a>
                 </div>
                 <div class="mt-8 flex flex-wrap gap-5 justify-center md:justify-start text-sm text-gray-600">
                     <div class="flex items-center gap-2">
@@ -372,8 +430,8 @@
             </div>
             <div class="flex-1 flex justify-center animate-on-scroll fade-in-right">
                 <div class="bg-white p-4 rounded-2xl shadow-xl border border-coklat-muda/30">
-                    <img src="https://s.wordpress.com/mshots/v1/https://jamubumarmur.biz.id?w=1200" width="100%" height="auto" class="rounded-xl max-w-full h-auto">
-                    <p class="text-xs text-gray-400 mt-3 text-left">*Contoh website yang pernah kami buat</p>
+                    <img src="https://s.wordpress.com/mshots/v1/https://jamubumarmur.biz.id?w=1200" width="1200" height="750" alt="Tangkapan layar website Jamu Bumarmur" loading="eager" fetchpriority="high" decoding="async" class="w-full aspect-[16/10] object-cover object-top rounded-xl bg-[#F3E7D7]">
+                    <p class="text-xs text-gray-500 mt-3 text-left">*Contoh website yang pernah kami buat</p>
                 </div>
             </div>
         </div>
@@ -463,7 +521,7 @@
             <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
                 
                 <!-- Paket Standar (4jt) - Sekarang sangat kuat -->
-                <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-coklat-muda/30 transform transition hover:scale-105 animate-on-scroll fade-in-left delay-200">
+                <div class="bg-white rounded-2xl shadow-warm overflow-hidden border border-coklat-muda/30 card-hover animate-on-scroll fade-in-left delay-200">
                     <div class="p-6 bg-[#FBF5E8] border-b border-coklat-muda/20">
                         <h3 class="text-2xl font-bold text-coklat">Paket Standar</h3>
                         <p class="text-gray-500 mt-1">Fitur lengkap untuk toko online & bisnis profesional</p>
@@ -532,12 +590,12 @@
                                 Form pesan & integrasi WhatsApp
                             </li>
                         </ul>
-                        <a href="#kontak" class="block text-center mt-6 bg-[#C4A27A] text-white py-3 rounded-lg font-semibold hover:bg-[#A67B5B] transition">Pilih Paket Standar</a>
+                        <a href="#kontak" class="btn-primary block text-center mt-6 py-3 rounded-lg font-semibold">Pilih Paket Standar</a>
                     </div>
                 </div>
                 
                 <!-- Paket Pro (6jt) - Fitur High Utility -->
-                <div class="bg-white rounded-2xl shadow-xl overflow-hidden border-2 border-[#A67B5B] transform transition hover:scale-105 relative animate-on-scroll fade-in-right delay-300">
+                <div class="bg-white rounded-2xl shadow-warm overflow-hidden border-2 border-[#A67B5B] card-hover relative animate-on-scroll fade-in-right delay-300">
                     <div class="absolute top-4 right-6 bg-[#A67B5B] text-white text-sm px-3 py-1 rounded-full flex items-center gap-1">
                         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
                             <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
@@ -605,7 +663,7 @@
                                 Priority Support + Update Bulanan
                             </li>
                         </ul>
-                        <a href="#kontak" class="block text-center mt-6 btn-primary text-white py-3 rounded-lg font-semibold">Pilih Paket Pro</a>
+                        <a href="#kontak" class="btn-primary block text-center mt-6 py-3 rounded-lg font-semibold">Pilih Paket Pro</a>
                     </div>
                 </div>
                 
@@ -687,7 +745,7 @@
                             </span>
                             <div>
                                 <p class="text-sm text-gray-500">WhatsApp</p>
-                                <a href="https://wa.me/6288989546234" target="_blank" class="text-xl font-semibold text-coklat hover:text-green-600 transition">+62 889-8954-6234</a>
+                                <a href="https://wa.me/6288989546234" target="_blank" rel="noopener" class="text-xl font-semibold text-coklat hover:text-green-700 transition-colors">+62 889-8954-6234</a>
                             </div>
                         </div>
                         
@@ -700,7 +758,7 @@
                             </span>
                             <div>
                                 <p class="text-sm text-gray-500">Email</p>
-                                <a href="mailto:jagadrenata001@gmail.com" class="text-lg font-medium text-coklat hover:text-[#C4A27A] transition">jagadrenata001@gmail.com</a>
+                                <a href="mailto:halo@digikarta.id" class="text-lg font-medium text-coklat hover:text-[#8B5E3C] transition-colors break-all">halo@digikarta.id</a>
                             </div>
                         </div>
                         
@@ -720,13 +778,17 @@
                     </div>
                     
                     <div class="mt-8 flex flex-col gap-3">
-                        <a href="https://wa.me/6288989546234?text=Halo%20DigiKarta%2C%20saya%20tertarik%20dengan%20jasa%20website%20UMKM" target="_blank" class="bg-green-600 hover:bg-green-700 text-white py-4 rounded-2xl font-semibold flex items-center justify-center gap-2 transition shadow-lg">
-                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">...</svg>
+                        <a href="https://wa.me/6288989546234?text=Halo%20DigiKarta%2C%20saya%20tertarik%20dengan%20jasa%20website%20UMKM" target="_blank" rel="noopener" class="btn-whatsapp py-4 rounded-2xl font-semibold flex items-center justify-center gap-2">
+                            <svg class="w-6 h-6 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                            </svg>
                             Chat WhatsApp Sekarang
                         </a>
-                        
-                        <a href="mailto:halo@digikarta.web.id" class="border-2 border-coklat-muda text-coklat py-4 rounded-2xl font-semibold flex items-center justify-center gap-2 hover:bg-[#F5E6D3] transition">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">...</svg>
+
+                        <a href="mailto:halo@digikarta.id" class="btn-secondary py-4 rounded-2xl font-semibold flex items-center justify-center gap-2">
+                            <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
                             Kirim Email
                         </a>
                     </div>
@@ -736,43 +798,47 @@
                 <div class="bg-white p-8 md:p-10 rounded-3xl shadow-xl animate-on-scroll fade-in-right">
                     <h3 class="text-2xl font-semibold text-coklat mb-6">Form Ketertarikan</h3>
                     
-                    <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="space-y-5">
-                        
-                        <!-- Access Key -->
+                    <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="space-y-4" novalidate>
                         <input type="hidden" name="access_key" value="56c4b745-9ef2-4526-93db-ea1813fedbd0">
-                        
-                        <!-- Subject Email -->
                         <input type="hidden" name="subject" value="Permintaan Konsultasi Website Baru">
-                        
-                        <!-- Nama -->
-                        <input type="text" name="nama" placeholder="Nama Lengkap *" class="w-full border border-gray-300 rounded-2xl px-5 py-3 focus:border-[#C4A27A] focus:ring-2 focus:ring-[#C4A27A]/30 outline-none transition" required>
-                        
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                            
-                            <!-- Email -->
-                            <input type="email" name="email" placeholder="Email Aktif" class="w-full border border-gray-300 rounded-2xl px-5 py-3 focus:border-[#C4A27A] focus:ring-2 focus:ring-[#C4A27A]/30 outline-none transition" required>
-                            
-                            <!-- WhatsApp -->
-                            <input type="tel" name="whatsapp" placeholder="Nomor WhatsApp *" class="w-full border border-gray-300 rounded-2xl px-5 py-3 focus:border-[#C4A27A] focus:ring-2 focus:ring-[#C4A27A]/30 outline-none transition" required>
+
+                        <div>
+                            <label for="nama" class="block text-sm font-medium text-coklat mb-1.5">Nama Lengkap <span aria-hidden="true">*</span></label>
+                            <input id="nama" type="text" name="nama" placeholder="Nama lengkap Anda" autocomplete="name" class="form-field" required>
                         </div>
-                        
-                        <!-- Paket -->
-                        <select name="paket" class="w-full border border-gray-300 rounded-2xl px-5 py-3 focus:border-[#C4A27A] focus:ring-2 focus:ring-[#C4A27A]/30 outline-none transition" required>
-                        
-                            <option value="">Pilih Paket</option>
-                            <option value="Paket Standar">Paket Standar (4 Juta)</option>
-                            <option value="Paket Pro">Paket Pro (6 Juta)</option>
-                            <option value="Konsultasi">Masih Konsultasi</option>
-                        </select>
-                        
-                        <!-- Pesan -->
-                        <textarea rows="4" name="pesan" placeholder="Deskripsi bisnis / kebutuhan website Anda..." class="w-full border border-gray-300 rounded-3xl px-5 py-3 focus:border-[#C4A27A] focus:ring-2 focus:ring-[#C4A27A]/30 outline-none transition resize-none"></textarea>
-                        
-                        <!-- Button -->
-                        <button type="submit" class="w-full bg-[#C4A27A] hover:bg-[#A67B5B] text-white font-semibold py-4 rounded-2xl text-lg transition shadow-lg">
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-coklat mb-1.5">Email Aktif <span aria-hidden="true">*</span></label>
+                                <input id="email" type="email" name="email" placeholder="nama@email.com" autocomplete="email" class="form-field" required>
+                            </div>
+                            <div>
+                                <label for="whatsapp" class="block text-sm font-medium text-coklat mb-1.5">Nomor WhatsApp <span aria-hidden="true">*</span></label>
+                                <input id="whatsapp" type="tel" name="whatsapp" placeholder="08xxxxxxxxxx" autocomplete="tel" inputmode="tel" class="form-field" required>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="paket" class="block text-sm font-medium text-coklat mb-1.5">Paket yang diminati <span aria-hidden="true">*</span></label>
+                            <select id="paket" name="paket" class="form-field" required>
+                                <option value="">Pilih paket</option>
+                                <option value="Paket Standar">Paket Standar (Rp4 juta)</option>
+                                <option value="Paket Pro">Paket Pro (Rp6 juta)</option>
+                                <option value="Konsultasi">Masih konsultasi</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="pesan" class="block text-sm font-medium text-coklat mb-1.5">Ceritakan kebutuhan Anda</label>
+                            <textarea id="pesan" rows="4" name="pesan" placeholder="Contoh: toko online herbal, butuh payment gateway dan katalog produk..." class="form-field resize-none"></textarea>
+                        </div>
+
+                        <button id="submitBtn" type="submit" class="btn-primary w-full font-semibold py-4 rounded-2xl text-lg disabled:opacity-70 disabled:cursor-not-allowed disabled:transform-none">
                             Kirim Permintaan Konsultasi
                         </button>
-                        
+
+                        <p id="formStatus" class="hidden text-sm rounded-xl px-4 py-3" role="status" aria-live="polite"></p>
+
                         <p class="text-center text-xs text-gray-500">
                             *Kami akan menghubungi Anda maksimal 1x24 jam
                         </p>
@@ -796,15 +862,16 @@
                         <li><a href="#home" class="text-gray-300 hover:text-[#D2B48C]">Beranda</a></li>
                         <li><a href="#fitur" class="text-gray-300 hover:text-[#D2B48C]">Fitur</a></li>
                         <li><a href="#harga" class="text-gray-300 hover:text-[#D2B48C]">Harga</a></li>
+                        <li><a href="proyek.html" class="text-gray-300 hover:text-[#D2B48C]">Proyek</a></li>
                         <li><a href="#cara-order" class="text-gray-300 hover:text-[#D2B48C]">Cara Order</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 class="text-lg font-semibold mb-3">Kontak</h4>
                     <ul class="space-y-2 text-gray-300">
-                        <li>Email: halo@digikarta.web.id</li>
+                        <li>Email: halo@digikarta.id</li>
                         <li>Telp: +62 889-8954-6234</li>
-                        <li>IG: @digikarta.web.id</li>
+                        <li>IG: @digikarta.id</li>
                     </ul>
                 </div>
                 <div>
@@ -832,79 +899,96 @@
         const iconOpen = document.getElementById('menuIconOpen');
         const iconClose = document.getElementById('menuIconClose');
         let mobileOpen = false;
-        
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 20) {
-                navbar.classList.add('nav-scrolled');
-            } else {
-                navbar.classList.remove('nav-scrolled');
-            }
-        });
-        
-        function toggleMobileMenu(open) {
-            if (open) {
-                mobileMenu.style.maxHeight = mobileMenu.scrollHeight + 'px';
-                iconOpen.classList.add('hidden');
-                iconClose.classList.remove('hidden');
-            } else {
-                mobileMenu.style.maxHeight = '0';
-                iconOpen.classList.remove('hidden');
-                iconClose.classList.add('hidden');
-            }
-            mobileOpen = open;
+
+        function onScroll() {
+            navbar.classList.toggle('nav-scrolled', window.scrollY > 20);
         }
-        
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+
+        function toggleMobileMenu(open) {
+            mobileOpen = open;
+            mobileMenu.classList.toggle('open', open);
+            mobileMenu.toggleAttribute('inert', !open);
+            menuBtn.setAttribute('aria-expanded', String(open));
+            menuBtn.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+            iconOpen.classList.toggle('hidden', open);
+            iconClose.classList.toggle('hidden', !open);
+        }
+
         menuBtn.addEventListener('click', (e) => {
             e.stopPropagation();
             toggleMobileMenu(!mobileOpen);
         });
-        
-        // Close mobile when clicking a link
+
         document.querySelectorAll('#mobileMenu a').forEach(link => {
-            link.addEventListener('click', () => {
-                toggleMobileMenu(false);
-            });
+            link.addEventListener('click', () => toggleMobileMenu(false));
         });
-        
-        // Click outside close
+
         document.addEventListener('click', (event) => {
-            if (mobileOpen && !navbar.contains(event.target)) {
+            if (mobileOpen && !navbar.contains(event.target)) toggleMobileMenu(false);
+        });
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && mobileOpen) {
                 toggleMobileMenu(false);
+                menuBtn.focus();
             }
         });
-        
+
         const contactForm = document.getElementById('contactForm');
-        
+        const formStatus = document.getElementById('formStatus');
+        const submitBtn = document.getElementById('submitBtn');
+
+        function showFormStatus(message, type) {
+            formStatus.textContent = message;
+            formStatus.classList.remove('hidden', 'bg-green-50', 'text-green-800', 'border', 'border-green-200', 'bg-red-50', 'text-red-800', 'border-red-200');
+            if (type === 'success') {
+                formStatus.classList.add('bg-green-50', 'text-green-800', 'border', 'border-green-200');
+            } else {
+                formStatus.classList.add('bg-red-50', 'text-red-800', 'border', 'border-red-200');
+            }
+        }
+
         if (contactForm) {
             contactForm.addEventListener('submit', async (e) => {
                 e.preventDefault();
-                
-                const formData = new FormData(contactForm);
-                
+
+                if (!contactForm.checkValidity()) {
+                    contactForm.reportValidity();
+                    return;
+                }
+
+                const originalLabel = submitBtn.textContent;
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Mengirim...';
+                formStatus.classList.add('hidden');
+
                 try {
                     const response = await fetch('https://api.web3forms.com/submit', {
                         method: 'POST',
-                        body: formData
+                        body: new FormData(contactForm)
                     });
-                    
                     const result = await response.json();
-                    
+
                     if (result.success) {
-                        alert('Terima kasih! Tim DigiKarta akan segera menghubungi Anda maksimal 1x24 jam melalui WhatsApp/Email.');
+                        showFormStatus('Terima kasih! Tim DigiKarta akan menghubungi Anda maksimal 1x24 jam melalui WhatsApp atau email.', 'success');
                         contactForm.reset();
                     } else {
-                        alert('Gagal mengirim form. Silakan coba lagi.');
+                        showFormStatus('Gagal mengirim form. Silakan coba lagi atau hubungi kami via WhatsApp.', 'error');
                         console.log(result);
                     }
-                    
                 } catch (error) {
                     console.error(error);
-                    alert('Terjadi error saat mengirim form.');
+                    showFormStatus('Terjadi error saat mengirim form. Silakan coba lagi atau hubungi kami via WhatsApp.', 'error');
+                } finally {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = originalLabel;
                 }
             });
         }
-        
-        // Smooth scroll
+
+        // Smooth scroll untuk anchor internal
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function(e) {
                 const href = this.getAttribute('href');
@@ -917,27 +1001,23 @@
                 }
             });
         });
-        
-        // Intersection Observer for scroll animations
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-        
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('animated');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, observerOptions);
-        
-        // Observe all elements with animate-on-scroll class
-        document.addEventListener('DOMContentLoaded', () => {
-            const animatedElements = document.querySelectorAll('.animate-on-scroll');
-            animatedElements.forEach(el => observer.observe(el));
-        });
+
+        // Reveal saat scroll; hormati prefers-reduced-motion
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!reduceMotion && 'IntersectionObserver' in window) {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animated');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+            document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+        } else {
+            document.querySelectorAll('.animate-on-scroll').forEach(el => el.classList.add('animated'));
+        }
     </script>
 </body>
 

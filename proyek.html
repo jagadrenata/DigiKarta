@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyek | DigiKarta — Web, Software & Digital Marketing</title>
+    <meta name="description" content="Lihat proyek dan contoh pekerjaan DigiKarta di bidang Web Development, Software Development, serta Digital Marketing & SEO untuk bisnis dan UMKM Indonesia.">
+    <meta name="author" content="DigiKarta">
+    <meta name="theme-color" content="#A67B5B">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://digikarta.id/proyek.html">
+    <link rel="icon" href="/images/favicon.ico">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:title" content="Proyek | DigiKarta">
+    <meta property="og:description" content="Portofolio dan contoh proyek DigiKarta: web development, software development, dan digital marketing & SEO.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://digikarta.id/proyek.html">
+    <meta property="og:image" content="https://digikarta.id/images/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script>document.documentElement.classList.add('js');</script>
+    <style>
+        :root {
+            --cream: #FFF9F0;
+            --cream-deep: #FFF3E4;
+            --surface: #FFFFFF;
+            --surface-soft: #FFFDF9;
+            --ink: #3E2A1F;
+            --coffee: #5C3E1F;
+            --muted: #75675A;
+            --accent: #8B5E3C;
+            --accent-hover: #744B2D;
+            --sand: #D2B48C;
+            --sand-light: #EBD5B3;
+            --line: rgba(210, 180, 140, 0.38);
+            --sage: #4F6B5A;
+            --sage-soft: #EAF0EB;
+            --honey: #94642F;
+            --honey-soft: #FBF0DF;
+            --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+            --shadow-warm: 0 18px 40px -22px rgba(92, 62, 31, 0.35), 0 6px 14px -8px rgba(92, 62, 31, 0.12);
+            --shadow-card: 0 10px 26px -18px rgba(92, 62, 31, 0.28);
+            --radius-lg: 28px;
+            --radius-md: 20px;
+            --radius-sm: 12px;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 5.5rem;
+        }
+
+        body {
+            margin: 0;
+            color: var(--ink);
+            background:
+                radial-gradient(1100px 520px at 85% -10%, #FFEEDB 0%, transparent 60%),
+                linear-gradient(135deg, #FFF9F0 0%, #FFF5EA 50%, #FFF9F0 100%);
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+            line-height: 1.6;
+        }
+
+        img, svg { display: block; max-width: 100%; }
+        a { color: inherit; }
+        button { font: inherit; }
+        [hidden] { display: none !important; }
+
+        ::selection { background: var(--sand-light); color: var(--ink); }
+
+        :focus-visible {
+            outline: 3px solid rgba(166, 123, 91, 0.55);
+            outline-offset: 3px;
+            border-radius: 8px;
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px; height: 1px;
+            padding: 0; margin: -1px;
+            overflow: hidden;
+            clip: rect(0 0 0 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        .wrap {
+            width: 100%;
+            max-width: 80rem;
+            margin-inline: auto;
+            padding-inline: 1.25rem;
+        }
+        @media (min-width: 640px) { .wrap { padding-inline: 1.75rem; } }
+        @media (min-width: 1024px) { .wrap { padding-inline: 2rem; } }
+
+        /* ---------- Navbar ---------- */
+        .site-nav {
+            position: fixed;
+            inset: 0 0 auto 0;
+            z-index: 50;
+            background: rgba(255, 249, 240, 0.86);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(210, 180, 140, 0.25);
+            transition: background-color 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+        }
+        .site-nav.scrolled {
+            background: rgba(255, 249, 240, 0.97);
+            box-shadow: 0 4px 20px rgba(92, 62, 31, 0.07);
+            border-bottom-color: rgba(210, 180, 140, 0.4);
+        }
+        .nav-row {
+            height: 4rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            text-decoration: none;
+            color: var(--accent);
+        }
+        .logo span { color: #C4A27A; }
+        .nav-links {
+            display: none;
+            align-items: center;
+            gap: 1.75rem;
+        }
+        @media (min-width: 900px) { .nav-links { display: flex; } }
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            color: var(--coffee);
+            transition: color 150ms ease;
+        }
+        @media (hover: hover) and (pointer: fine) {
+            .nav-links a:hover { color: var(--accent); }
+        }
+        .nav-links a[aria-current="page"] {
+            color: var(--accent);
+            font-weight: 700;
+            position: relative;
+        }
+        .nav-links a[aria-current="page"]::after {
+            content: "";
+            position: absolute;
+            left: 0; right: 0; bottom: -6px;
+            height: 2px;
+            border-radius: 2px;
+            background: var(--sand);
+        }
+        .nav-cta {
+            display: none;
+            text-decoration: none;
+            background: var(--accent);
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 0.6rem 1rem;
+            border-radius: 10px;
+            box-shadow: 0 8px 18px -10px rgba(92, 62, 31, 0.6);
+            transition: background-color 160ms ease, transform 160ms var(--ease-out);
+        }
+        @media (min-width: 900px) { .nav-cta { display: inline-flex; } }
+        @media (hover: hover) and (pointer: fine) {
+            .nav-cta:hover { background: var(--accent-hover); transform: translateY(-1px); }
+        }
+        .nav-cta:active { transform: scale(0.97); }
+
+        .menu-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            margin-right: -8px;
+            border: 0;
+            border-radius: 12px;
+            background: transparent;
+            color: var(--coffee);
+            cursor: pointer;
+            transition: background-color 150ms ease, transform 160ms var(--ease-out);
+        }
+        .menu-btn:active { transform: scale(0.94); }
+        @media (hover: hover) and (pointer: fine) {
+            .menu-btn:hover { background: rgba(245, 230, 211, 0.8); }
+        }
+        @media (min-width: 900px) { .menu-btn { display: none; } }
+        .menu-btn svg { width: 24px; height: 24px; }
+
+        .mobile-menu {
+            display: grid;
+            grid-template-rows: 0fr;
+            opacity: 0;
+            visibility: hidden;
+            border-top: 1px solid rgba(210, 180, 140, 0.25);
+            background: rgba(255, 249, 240, 0.98);
+            transition: grid-template-rows 240ms var(--ease-out), opacity 180ms ease, visibility 0s linear 240ms;
+        }
+        .mobile-menu > div { overflow: hidden; }
+        .mobile-menu.open {
+            grid-template-rows: 1fr;
+            opacity: 1;
+            visibility: visible;
+            transition: grid-template-rows 240ms var(--ease-out), opacity 180ms ease, visibility 0s linear 0s;
+        }
+        .mobile-menu nav {
+            display: grid;
+            gap: 0.15rem;
+            padding: 0.75rem 1rem 1rem;
+        }
+        .mobile-menu a {
+            text-decoration: none;
+            color: var(--coffee);
+            padding: 0.7rem 0.75rem;
+            border-radius: 10px;
+            font-weight: 500;
+            transition: background-color 150ms ease;
+        }
+        .mobile-menu a[aria-current="page"] {
+            background: rgba(235, 213, 179, 0.5);
+            font-weight: 700;
+            color: var(--accent);
+        }
+        .mobile-menu a:active { background: #F5E6D3; }
+        @media (min-width: 900px) { .mobile-menu { display: none; } }
+
+        /* ---------- Buttons ---------- */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            min-height: 48px;
+            padding: 0.8rem 1.35rem;
+            border-radius: 14px;
+            border: 1px solid transparent;
+            font-weight: 650;
+            font-size: 0.98rem;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 160ms var(--ease-out), box-shadow 160ms ease;
+        }
+        .btn:active { transform: scale(0.97); }
+        .btn-primary {
+            background: var(--accent);
+            color: #fff;
+            box-shadow: 0 10px 22px -12px rgba(92, 62, 31, 0.7);
+        }
+        .btn-secondary {
+            background: transparent;
+            color: var(--coffee);
+            border-color: var(--sand);
+        }
+        .btn-whatsapp {
+            background: #157347;
+            color: #fff;
+            box-shadow: 0 10px 22px -12px rgba(21, 115, 71, 0.65);
+        }
+        @media (hover: hover) and (pointer: fine) {
+            .btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); }
+            .btn-secondary:hover { background: #F5E6D3; transform: translateY(-1px); }
+            .btn-whatsapp:hover { background: #11603B; transform: translateY(-1px); }
+        }
+        .btn svg { width: 18px; height: 18px; flex-shrink: 0; }
+
+        /* ---------- Hero ---------- */
+        .hero {
+            padding-top: 7.5rem;
+            padding-bottom: 2.75rem;
+        }
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.4rem 0.85rem;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.72);
+            color: var(--accent);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+        .eyebrow-dot {
+            width: 7px; height: 7px; border-radius: 50%;
+            background: var(--sand);
+            flex-shrink: 0;
+        }
+        .hero h1 {
+            margin: 1.1rem 0 0;
+            font-size: clamp(2.25rem, 5.5vw, 3.75rem);
+            line-height: 1.08;
+            letter-spacing: -0.035em;
+            color: var(--ink);
+            max-width: 18ch;
+        }
+        .hero h1 em {
+            font-style: normal;
+            color: var(--ink);
+            position: relative;
+            white-space: nowrap;
+        }
+        .hero h1 em::after {
+            content: "";
+            position: absolute;
+            left: -0.06em; right: -0.06em; bottom: 0.04em;
+            height: 0.55em;
+            z-index: -1;
+            background: url("images/highlight1.png") no-repeat center / 100% 100%;
+        }
+        .hero p {
+            margin: 1.1rem 0 0;
+            max-width: 42rem;
+            color: var(--muted);
+            font-size: 1.06rem;
+            line-height: 1.7;
+        }
+
+        /* ---------- Featured ---------- */
+        .featured-wrap { padding-bottom: 3rem; }
+        .section-head {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 1rem;
+            margin-bottom: 1.1rem;
+        }
+        .section-kicker {
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.13em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 0.25rem;
+        }
+        .section-title {
+            margin: 0;
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            line-height: 1.2;
+            letter-spacing: -0.025em;
+        }
+
+        .featured-card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-warm);
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1fr;
+        }
+        @media (min-width: 960px) {
+            .featured-card { grid-template-columns: 1.12fr 0.88fr; }
+        }
+        .featured-visual {
+            position: relative;
+            padding: 1.5rem;
+            background:
+                radial-gradient(600px 300px at 20% 0%, #F8E6CF 0%, transparent 65%),
+                linear-gradient(145deg, #F4E5D3 0%, #EAD5BD 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        @media (min-width: 640px) { .featured-visual { padding: 2rem; } }
+        .browser {
+            width: 100%;
+            background: #fff;
+            border-radius: 16px;
+            border: 1px solid rgba(92, 62, 31, 0.12);
+            box-shadow: 0 26px 50px -24px rgba(62, 42, 31, 0.45);
+            overflow: hidden;
+        }
+        .browser-bar {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            padding: 0.65rem 0.85rem;
+            background: #FBF6EE;
+            border-bottom: 1px solid rgba(210, 180, 140, 0.3);
+        }
+        .browser-dots { display: flex; gap: 5px; flex-shrink: 0; }
+        .browser-dots span { width: 8px; height: 8px; border-radius: 50%; background: #D8C1A6; }
+        .browser-dots span:first-child { background: #D79A80; }
+        .browser-dots span:nth-child(2) { background: #E2C27F; }
+        .browser-dots span:last-child { background: #A9C3A1; }
+        .browser-url {
+            flex: 1;
+            min-width: 0;
+            background: #fff;
+            border: 1px solid rgba(210, 180, 140, 0.35);
+            border-radius: 7px;
+            padding: 0.22rem 0.65rem;
+            font-size: 0.72rem;
+            color: var(--muted);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .browser-shot {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16 / 10;
+            object-fit: cover;
+            object-position: top;
+            background: linear-gradient(135deg, #F6EBDD 0%, #EBD7C0 100%);
+        }
+        .featured-badge {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.38rem 0.75rem;
+            border-radius: 999px;
+            background: var(--ink);
+            color: #FFF9F0;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            box-shadow: 0 8px 18px -10px rgba(62, 42, 31, 0.7);
+        }
+        .featured-badge svg { width: 13px; height: 13px; color: #E9C98F; }
+
+        .featured-content {
+            padding: 1.75rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        @media (min-width: 640px) { .featured-content { padding: 2.25rem; } }
+        @media (min-width: 960px) { .featured-content { justify-content: center; } }
+
+        .badge-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+        .chip {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.3rem 0.7rem;
+            border-radius: 999px;
+            font-size: 0.76rem;
+            font-weight: 650;
+            line-height: 1.4;
+            white-space: nowrap;
+        }
+        .chip-web { background: #F6E7D5; color: #7A4E2B; }
+        .chip-software { background: var(--sage-soft); color: #3B5445; }
+        .chip-marketing { background: var(--honey-soft); color: #7A4F1E; }
+        .chip-dummy {
+            background: #F4F0EB;
+            color: #74685C;
+            border: 1px dashed rgba(116, 104, 92, 0.35);
+            font-weight: 600;
+        }
+        .featured-content h2 {
+            margin: 0;
+            font-size: clamp(1.6rem, 3vw, 2.1rem);
+            line-height: 1.18;
+            letter-spacing: -0.025em;
+        }
+        .featured-content > p {
+            margin: 0;
+            color: var(--muted);
+            line-height: 1.7;
+        }
+        .highlight-list {
+            list-style: none;
+            margin: 0.25rem 0 0;
+            padding: 0;
+            display: grid;
+            gap: 0.55rem;
+        }
+        .highlight-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.6rem;
+            font-size: 0.94rem;
+            color: var(--coffee);
+        }
+        .highlight-list svg {
+            width: 18px;
+            height: 18px;
+            margin-top: 0.18rem;
+            flex-shrink: 0;
+            color: var(--accent);
+        }
+        .tag-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin-top: 0.15rem;
+        }
+        .tag {
+            font-size: 0.78rem;
+            color: var(--muted);
+            background: var(--surface-soft);
+            border: 1px solid var(--line);
+            padding: 0.25rem 0.6rem;
+            border-radius: 8px;
+            white-space: nowrap;
+        }
+        .featured-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.7rem;
+            margin-top: 0.5rem;
+        }
+
+        /* ---------- Filters + grid ---------- */
+        .projects-section { padding-bottom: 4.5rem; }
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.6rem;
+            margin: 1.4rem 0 1.6rem;
+        }
+        .filter-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            min-height: 44px;
+            padding: 0.55rem 1rem;
+            border-radius: 999px;
+            border: 1px solid var(--line);
+            background: rgba(255, 255, 255, 0.72);
+            color: var(--coffee);
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, transform 160ms var(--ease-out);
+        }
+        .filter-btn:active { transform: scale(0.97); }
+        .filter-btn .count {
+            font-size: 0.75rem;
+            font-weight: 700;
+            min-width: 1.25rem;
+            height: 1.25rem;
+            padding: 0 0.3rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 999px;
+            background: rgba(210, 180, 140, 0.28);
+            color: var(--accent);
+            font-variant-numeric: tabular-nums;
+        }
+        .filter-btn[aria-pressed="true"] {
+            background: var(--ink);
+            border-color: var(--ink);
+            color: #FFF9F0;
+        }
+        .filter-btn[aria-pressed="true"] .count {
+            background: rgba(255, 249, 240, 0.18);
+            color: #FFF9F0;
+        }
+        @media (hover: hover) and (pointer: fine) {
+            .filter-btn[aria-pressed="false"]:hover { background: #F5E6D3; border-color: var(--sand); }
+        }
+        .filter-result {
+            margin: 0 0 0 auto;
+            font-size: 0.85rem;
+            color: var(--muted);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+            gap: 1.4rem;
+        }
+        .project-card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: var(--shadow-card);
+            transition: transform 200ms var(--ease-out), box-shadow 200ms var(--ease-out), border-color 200ms ease;
+        }
+        @media (hover: hover) and (pointer: fine) {
+            .project-card:hover {
+                transform: translateY(-3px);
+                border-color: rgba(166, 123, 91, 0.5);
+                box-shadow: 0 24px 38px -22px rgba(92, 62, 31, 0.35);
+            }
+        }
+        .project-card .preview {
+            aspect-ratio: 16 / 10;
+            background: #F6EFE5;
+            border-bottom: 1px solid rgba(210, 180, 140, 0.28);
+            overflow: hidden;
+        }
+        .project-card .preview svg { width: 100%; height: 100%; }
+        .card-body {
+            padding: 1.35rem 1.35rem 1.45rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+            flex: 1;
+        }
+        .card-body h3 {
+            margin: 0.15rem 0 0;
+            font-size: 1.22rem;
+            line-height: 1.3;
+            letter-spacing: -0.015em;
+        }
+        .card-body p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 0.94rem;
+            line-height: 1.65;
+        }
+        .card-body .tag-row { margin-top: 0.1rem; }
+        .card-link {
+            margin-top: auto;
+            padding-top: 0.85rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            color: var(--accent);
+            font-weight: 650;
+            font-size: 0.92rem;
+            text-decoration: none;
+            transition: color 150ms ease, gap 160ms var(--ease-out);
+        }
+        @media (hover: hover) and (pointer: fine) {
+            .card-link:hover { color: var(--accent-hover); gap: 0.55rem; }
+        }
+        .card-link svg { width: 16px; height: 16px; }
+
+        /* ---------- CTA ---------- */
+        .cta-section { padding-bottom: 4.5rem; }
+        .cta-panel {
+            position: relative;
+            overflow: hidden;
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            color: #FFF9F0;
+            background:
+                radial-gradient(620px 300px at 90% 0%, rgba(210, 180, 140, 0.24) 0%, transparent 65%),
+                linear-gradient(140deg, #3E2A1F 0%, #4E3525 60%, #5C3E1F 100%);
+            display: grid;
+            gap: 1.5rem;
+            align-items: center;
+        }
+        @media (min-width: 640px) { .cta-panel { padding: 2.6rem; } }
+        @media (min-width: 900px) {
+            .cta-panel { grid-template-columns: 1.25fr 0.75fr; gap: 2rem; }
+            .cta-actions { justify-content: flex-end; }
+        }
+        .cta-panel h2 {
+            margin: 0;
+            font-size: clamp(1.55rem, 3vw, 2.1rem);
+            line-height: 1.2;
+            letter-spacing: -0.025em;
+        }
+        .cta-panel p {
+            margin: 0.65rem 0 0;
+            max-width: 36rem;
+            color: rgba(255, 249, 240, 0.8);
+            line-height: 1.65;
+        }
+        .cta-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.7rem;
+        }
+        .cta-panel .btn-secondary {
+            color: #FFF9F0;
+            border-color: rgba(235, 213, 179, 0.55);
+        }
+        @media (hover: hover) and (pointer: fine) {
+            .cta-panel .btn-secondary:hover { background: rgba(255, 249, 240, 0.1); }
+        }
+        .cta-panel .btn-primary { background: #E7C9A0; color: #3E2A1F; box-shadow: none; }
+        @media (hover: hover) and (pointer: fine) {
+            .cta-panel .btn-primary:hover { background: #F2DCBC; }
+        }
+
+        /* ---------- Footer ---------- */
+        .site-footer {
+            background: #3E2A1F;
+            color: #fff;
+            padding: 2.6rem 0 1.6rem;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+        @media (min-width: 720px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1fr; } }
+        .site-footer h3 {
+            margin: 0 0 0.6rem;
+            font-size: 1.4rem;
+            color: #D2B48C;
+            letter-spacing: -0.02em;
+        }
+        .site-footer h4 {
+            margin: 0 0 0.8rem;
+            font-size: 1rem;
+            font-weight: 650;
+        }
+        .site-footer p, .site-footer li, .site-footer a {
+            color: rgba(255, 255, 255, 0.72);
+            font-size: 0.92rem;
+            line-height: 1.75;
+        }
+        .site-footer p { margin: 0; }
+        .site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.25rem; }
+        .site-footer a { text-decoration: none; transition: color 150ms ease; }
+        @media (hover: hover) and (pointer: fine) {
+            .site-footer a:hover { color: #EBD5B3; }
+        }
+        .footer-bottom {
+            margin-top: 2rem;
+            padding-top: 1.4rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.14);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem 1rem;
+            align-items: center;
+            justify-content: space-between;
+            color: rgba(255, 255, 255, 0.58);
+            font-size: 0.84rem;
+        }
+        .footer-bottom span { display: inline-flex; align-items: center; gap: 0.4rem; }
+        .footer-bottom svg { width: 16px; height: 16px; color: #86C59A; flex-shrink: 0; }
+
+        /* ---------- Reveal ---------- */
+        .js .reveal {
+            opacity: 0;
+            transform: translateY(12px);
+        }
+        .js .reveal.is-visible {
+            animation: revealUp 460ms var(--ease-out) var(--d, 0ms) both;
+        }
+        @keyframes revealUp {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .delay-1 { --d: 60ms; }
+        .delay-2 { --d: 120ms; }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after {
+                animation-duration: 1ms !important;
+                animation-delay: 0ms !important;
+                transition-duration: 1ms !important;
+            }
+            .js .reveal { opacity: 1 !important; transform: none !important; }
+            .project-card:hover, .btn:hover, .btn:active, .nav-cta:hover, .nav-cta:active { transform: none !important; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="site-nav" id="navbar" aria-label="Navigasi utama">
+        <div class="wrap nav-row">
+            <a href="index.html#home" class="logo" aria-label="DigiKarta — Beranda">Digi<span>Karta</span></a>
+
+            <div class="nav-links">
+                <a href="index.html#home">Beranda</a>
+                <a href="index.html#fitur">Fitur</a>
+                <a href="index.html#harga">Harga</a>
+                <a href="proyek.html" aria-current="page">Proyek</a>
+                <a href="index.html#cara-order">Cara Order</a>
+                <a href="index.html#kontak">Kontak</a>
+            </div>
+
+            <a href="index.html#kontak" class="nav-cta">Konsultasi Gratis</a>
+
+            <button class="menu-btn" id="menuBtn" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileMenu">
+                <svg id="iconOpen" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+                <svg id="iconClose" class="hidden" style="display:none" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+        </div>
+
+        <div class="mobile-menu" id="mobileMenu" inert>
+            <div>
+                <nav aria-label="Navigasi seluler">
+                    <a href="index.html#home">Beranda</a>
+                    <a href="index.html#fitur">Fitur</a>
+                    <a href="index.html#harga">Harga</a>
+                    <a href="proyek.html" aria-current="page">Proyek</a>
+                    <a href="index.html#cara-order">Cara Order</a>
+                    <a href="index.html#kontak">Kontak</a>
+                </nav>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="wrap">
+                <span class="eyebrow reveal"><span class="eyebrow-dot" aria-hidden="true"></span>Portofolio DigiKarta</span>
+                <h1 class="reveal delay-1">Proyek yang kami <em>kerjakan</em>.</h1>
+                <p class="reveal delay-2">Dari website bisnis dan sistem internal sampai optimasi pencarian. Setiap proyek dikerjakan dengan fokus pada fungsi, kecepatan, dan kemudahan pengelolaan.</p>
+            </div>
+        </section>
+
+        <!-- Proyek Unggulan -->
+        <section class="featured-wrap" id="proyek-unggulan" aria-labelledby="featured-title" data-category="web">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <div>
+                        <span class="section-kicker">Proyek Utama</span>
+                        <h2 class="section-title" id="featured-title">Yang paling kami banggakan</h2>
+                    </div>
+                </div>
+
+                <article class="featured-card reveal delay-1">
+                    <div class="featured-visual">
+                        <span class="featured-badge">
+                            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            Proyek Unggulan
+                        </span>
+                        <div class="browser">
+                            <div class="browser-bar" aria-hidden="true">
+                                <div class="browser-dots"><span></span><span></span><span></span></div>
+                                <div class="browser-url">jamubumarmur.biz.id</div>
+                            </div>
+                            <img class="browser-shot" src="https://s.wordpress.com/mshots/v1/https://jamubumarmur.biz.id?w=1200" width="1200" height="750" alt="Tampilan website toko online Jamu Bumarmur" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+
+                    <div class="featured-content">
+                        <div class="badge-row">
+                            <span class="chip chip-web">Web Development</span>
+                            <span class="chip chip-dummy">Studi kasus nyata</span>
+                        </div>
+                        <h2>Jamu Bumarmur — Toko Online Herbal</h2>
+                        <p>Website toko online untuk produk jamu dan herbal, dirancang agar pengunjung mudah melihat katalog, memahami manfaat produk, dan menyelesaikan pemesanan dari ponsel.</p>
+
+                        <ul class="highlight-list">
+                            <li>
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M5 13l4 4L19 7"/></svg>
+                                Katalog produk dan halaman detail yang responsif di mobile
+                            </li>
+                            <li>
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M5 13l4 4L19 7"/></svg>
+                                Alur pemesanan terhubung langsung ke WhatsApp
+                            </li>
+                            <li>
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M5 13l4 4L19 7"/></svg>
+                                Struktur konten rapi untuk kebutuhan SEO dasar
+                            </li>
+                        </ul>
+
+                        <div class="tag-row">
+                            <span class="tag">Company &amp; E-commerce</span>
+                            <span class="tag">Responsif</span>
+                            <span class="tag">WhatsApp Order</span>
+                            <span class="tag">SEO Dasar</span>
+                        </div>
+
+                        <div class="featured-actions">
+                            <a href="https://jamubumarmur.biz.id" target="_blank" rel="noopener" class="btn btn-primary">
+                                Lihat Website
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M9 7h8v8"/></svg>
+                            </a>
+                            <a href="https://wa.me/6288989546234?text=Halo%20DigiKarta%2C%20saya%20tertarik%20membuat%20website%20seperti%20Jamu%20Bumarmur" target="_blank" rel="noopener" class="btn btn-secondary">Diskusikan Proyek Serupa</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Daftar Proyek -->
+        <section class="projects-section" id="daftar-proyek" aria-labelledby="projects-title">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <div>
+                        <span class="section-kicker">Jelajahi Kategori</span>
+                        <h2 class="section-title" id="projects-title">Pilih bidang yang Anda butuhkan</h2>
+                    </div>
+                </div>
+
+                <div class="filter-bar reveal delay-1" role="group" aria-label="Filter kategori proyek">
+                    <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">
+                        Semua <span class="count">4</span>
+                    </button>
+                    <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">
+                        Web Development <span class="count">2</span>
+                    </button>
+                    <button class="filter-btn" type="button" data-filter="software" aria-pressed="false">
+                        Software Development <span class="count">1</span>
+                    </button>
+                    <button class="filter-btn" type="button" data-filter="marketing" aria-pressed="false">
+                        Digital Marketing &amp; SEO <span class="count">1</span>
+                    </button>
+                    <p class="filter-result" id="filterResult" role="status" aria-live="polite">Menampilkan 4 proyek</p>
+                </div>
+
+                <div class="project-grid" id="projectGrid">
+                    <!-- Software Development -->
+                    <article class="project-card reveal delay-1" data-category="software">
+                        <div class="preview" aria-hidden="true">
+                            <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="presentation">
+                                <defs>
+                                    <linearGradient id="bg-sw" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0" stop-color="#EDF3EE"/>
+                                        <stop offset="1" stop-color="#DCE8DE"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="640" height="400" fill="url(#bg-sw)"/>
+                                <g>
+                                    <rect x="52" y="42" width="536" height="316" rx="16" fill="#FFFFFF" stroke="#CBD9CF"/>
+                                    <rect x="52" y="42" width="116" height="316" rx="16" fill="#3F5A4A"/>
+                                    <rect x="52" y="330" width="116" height="28" rx="10" fill="#3F5A4A"/>
+                                    <circle cx="78" cy="76" r="10" fill="#9CC0A6"/>
+                                    <rect x="96" y="71" width="46" height="9" rx="4.5" fill="#DCE8DE"/>
+                                    <rect x="70" y="112" width="78" height="10" rx="5" fill="#84A88E"/>
+                                    <rect x="70" y="140" width="62" height="9" rx="4.5" fill="#5E7D6B"/>
+                                    <rect x="70" y="168" width="72" height="9" rx="4.5" fill="#5E7D6B"/>
+                                    <rect x="70" y="196" width="54" height="9" rx="4.5" fill="#5E7D6B"/>
+                                    <rect x="70" y="224" width="66" height="9" rx="4.5" fill="#5E7D6B"/>
+                                    <rect x="192" y="66" width="180" height="12" rx="6" fill="#3E5A49"/>
+                                    <rect x="486" y="60" width="80" height="24" rx="12" fill="#EAF0EB" stroke="#CBD9CF"/>
+                                    <rect x="192" y="104" width="122" height="64" rx="10" fill="#F4F8F4" stroke="#DCE8DE"/>
+                                    <rect x="328" y="104" width="122" height="64" rx="10" fill="#F4F8F4" stroke="#DCE8DE"/>
+                                    <rect x="464" y="104" width="102" height="64" rx="10" fill="#EAF0EB" stroke="#CBD9CF"/>
+                                    <rect x="206" y="120" width="42" height="7" rx="3.5" fill="#9AB4A1"/>
+                                    <rect x="206" y="138" width="62" height="14" rx="4" fill="#4F6B5A"/>
+                                    <rect x="342" y="120" width="42" height="7" rx="3.5" fill="#9AB4A1"/>
+                                    <rect x="342" y="138" width="54" height="14" rx="4" fill="#4F6B5A"/>
+                                    <rect x="478" y="120" width="42" height="7" rx="3.5" fill="#9AB4A1"/>
+                                    <rect x="478" y="138" width="48" height="14" rx="4" fill="#4F6B5A"/>
+                                    <rect x="192" y="188" width="250" height="140" rx="10" fill="#FBFCFB" stroke="#DCE8DE"/>
+                                    <rect x="210" y="204" width="88" height="9" rx="4.5" fill="#6F8A7A"/>
+                                    <rect x="216" y="286" width="22" height="26" rx="4" fill="#C9DDCF"/>
+                                    <rect x="246" y="262" width="22" height="50" rx="4" fill="#A7C6B1"/>
+                                    <rect x="276" y="272" width="22" height="40" rx="4" fill="#C9DDCF"/>
+                                    <rect x="306" y="240" width="22" height="72" rx="4" fill="#7FA68D"/>
+                                    <rect x="336" y="252" width="22" height="60" rx="4" fill="#A7C6B1"/>
+                                    <rect x="366" y="224" width="22" height="88" rx="4" fill="#4F6B5A"/>
+                                    <rect x="456" y="188" width="110" height="140" rx="10" fill="#FBFCFB" stroke="#DCE8DE"/>
+                                    <rect x="470" y="204" width="54" height="8" rx="4" fill="#6F8A7A"/>
+                                    <rect x="470" y="228" width="82" height="8" rx="4" fill="#DCE8DE"/>
+                                    <rect x="470" y="248" width="68" height="8" rx="4" fill="#DCE8DE"/>
+                                    <rect x="470" y="268" width="76" height="8" rx="4" fill="#DCE8DE"/>
+                                    <rect x="470" y="288" width="58" height="8" rx="4" fill="#DCE8DE"/>
+                                    <rect x="470" y="308" width="36" height="8" rx="4" fill="#A7C6B1"/>
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <div class="badge-row">
+                                <span class="chip chip-software">Software Development</span>
+                                <span class="chip chip-dummy">Contoh proyek</span>
+                            </div>
+                            <h3>KasirKu — Kasir &amp; Inventori Multi-Outlet</h3>
+                            <p>Sistem kasir berbasis web untuk mencatat transaksi, memantau stok tiap cabang, dan membuat laporan penjualan harian dalam satu dashboard.</p>
+                            <div class="tag-row">
+                                <span class="tag">Dashboard Admin</span>
+                                <span class="tag">Stok &amp; Laporan</span>
+                                <span class="tag">Multi-outlet</span>
+                            </div>
+                            <a href="https://wa.me/6288989546234?text=Halo%20DigiKarta%2C%20saya%20tertarik%20dengan%20pembuatan%20sistem%20kasir%20%26%20inventori%20seperti%20KasirKu" target="_blank" rel="noopener" class="card-link">
+                                Diskusikan proyek serupa
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-6-6l6 6-6 6"/></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Digital Marketing & SEO -->
+                    <article class="project-card reveal delay-2" data-category="marketing">
+                        <div class="preview" aria-hidden="true">
+                            <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="presentation">
+                                <defs>
+                                    <linearGradient id="bg-mk" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0" stop-color="#FAF2E6"/>
+                                        <stop offset="1" stop-color="#F1E1C8"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="640" height="400" fill="url(#bg-mk)"/>
+                                <g>
+                                    <rect x="48" y="54" width="358" height="292" rx="16" fill="#FFFFFF" stroke="#E7D5BC"/>
+                                    <circle cx="76" cy="84" r="10" fill="#F2E1C8"/>
+                                    <rect x="98" y="78" width="140" height="12" rx="6" fill="#8B6A45"/>
+                                    <rect x="66" y="104" width="322" height="1" fill="#F0E4D3"/>
+                                    <rect x="72" y="132" width="286" height="12" rx="6" fill="#3E2A1F"/>
+                                    <rect x="72" y="154" width="236" height="9" rx="4.5" fill="#B9A48E"/>
+                                    <rect x="72" y="172" width="262" height="9" rx="4.5" fill="#D8C8B4"/>
+                                    <rect x="72" y="198" width="56" height="18" rx="9" fill="#F2E1C8"/>
+                                    <rect x="136" y="198" width="72" height="18" rx="9" fill="#F6EBDA"/>
+                                    <circle cx="86" cy="246" r="16" fill="#F4E5D3"/>
+                                    <rect x="112" y="234" width="150" height="10" rx="5" fill="#6B5340"/>
+                                    <rect x="112" y="252" width="112" height="8" rx="4" fill="#D2B99D"/>
+                                    <rect x="72" y="284" width="290" height="8" rx="4" fill="#EDE1D2"/>
+                                    <rect x="72" y="302" width="236" height="8" rx="4" fill="#EDE1D2"/>
+                                    <circle cx="306" cy="250" r="18" fill="#E8C98E"/>
+                                    <path d="M297 250l6 6 11-13" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+                                    <rect x="430" y="42" width="162" height="154" rx="16" fill="#3E2A1F"/>
+                                    <rect x="448" y="60" width="70" height="8" rx="4" fill="#C5A984"/>
+                                    <rect x="448" y="80" width="82" height="18" rx="5" fill="#FFF9F0"/>
+                                    <rect x="448" y="108" width="30" height="7" rx="3.5" fill="#8E755B"/>
+                                    <polyline points="448,164 476,148 502,154 528,132 556,140 574,114" fill="none" stroke="#E2BE86" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <circle cx="574" cy="114" r="5.5" fill="#F2D9AF"/>
+
+                                    <rect x="430" y="214" width="162" height="132" rx="16" fill="#FFFFFF" stroke="#E7D5BC"/>
+                                    <rect x="448" y="232" width="64" height="8" rx="4" fill="#9A7B58"/>
+                                    <rect x="448" y="256" width="126" height="10" rx="5" fill="#F2E6D5"/>
+                                    <rect x="448" y="256" width="88" height="10" rx="5" fill="#B9854A"/>
+                                    <rect x="448" y="280" width="126" height="10" rx="5" fill="#F2E6D5"/>
+                                    <rect x="448" y="280" width="58" height="10" rx="5" fill="#D7A466"/>
+                                    <rect x="448" y="304" width="126" height="10" rx="5" fill="#F2E6D5"/>
+                                    <rect x="448" y="304" width="104" height="10" rx="5" fill="#C48F51"/>
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <div class="badge-row">
+                                <span class="chip chip-marketing">Digital Marketing &amp; SEO</span>
+                                <span class="chip chip-dummy">Contoh proyek</span>
+                            </div>
+                            <h3>Rasa Lokal — SEO Lokal &amp; Google Ads</h3>
+                            <p>Strategi pencarian untuk katering rumahan: pembenahan profil Google Bisnis, riset kata kunci lokal, dan landing page yang mengarahkan calon pelanggan ke WhatsApp.</p>
+                            <div class="tag-row">
+                                <span class="tag">SEO Lokal</span>
+                                <span class="tag">Google Ads</span>
+                                <span class="tag">Landing Page</span>
+                            </div>
+                            <a href="https://wa.me/6288989546234?text=Halo%20DigiKarta%2C%20saya%20tertarik%20dengan%20layanan%20Digital%20Marketing%20%26%20SEO%20seperti%20Rasa%20Lokal" target="_blank" rel="noopener" class="card-link">
+                                Diskusikan proyek serupa
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-6-6l6 6-6 6"/></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Web Development -->
+                    <article class="project-card reveal delay-2" data-category="web">
+                        <div class="preview" aria-hidden="true">
+                            <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="presentation">
+                                <defs>
+                                    <linearGradient id="bg-wb" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0" stop-color="#F7EFE4"/>
+                                        <stop offset="1" stop-color="#EADBC7"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="640" height="400" fill="url(#bg-wb)"/>
+                                <g>
+                                    <rect x="48" y="42" width="544" height="316" rx="16" fill="#FFFFFF" stroke="#E3D2BC"/>
+                                    <rect x="48" y="42" width="544" height="42" rx="16" fill="#FBF6EE"/>
+                                    <rect x="48" y="68" width="544" height="16" fill="#FBF6EE"/>
+                                    <circle cx="74" cy="64" r="6" fill="#D9A58B"/>
+                                    <circle cx="92" cy="64" r="6" fill="#E3C07F"/>
+                                    <circle cx="110" cy="64" r="6" fill="#A9C3A1"/>
+                                    <rect x="142" y="58" width="72" height="11" rx="5.5" fill="#7A5230"/>
+                                    <rect x="414" y="58" width="44" height="9" rx="4.5" fill="#B8A28A"/>
+                                    <rect x="470" y="58" width="44" height="9" rx="4.5" fill="#B8A28A"/>
+                                    <rect x="526" y="53" width="42" height="20" rx="10" fill="#8B5E3C"/>
+
+                                    <rect x="76" y="112" width="194" height="16" rx="8" fill="#3E2A1F"/>
+                                    <rect x="76" y="138" width="164" height="16" rx="8" fill="#3E2A1F"/>
+                                    <rect x="76" y="174" width="210" height="8" rx="4" fill="#C9B8A4"/>
+                                    <rect x="76" y="190" width="170" height="8" rx="4" fill="#DCCDBB"/>
+                                    <rect x="76" y="218" width="94" height="28" rx="14" fill="#8B5E3C"/>
+                                    <rect x="180" y="218" width="74" height="28" rx="14" fill="#F6EBDD" stroke="#DCCBB8"/>
+
+                                    <rect x="330" y="106" width="228" height="126" rx="14" fill="#F6E9D7" stroke="#E3D2BC"/>
+                                    <circle cx="394" cy="166" r="32" fill="#E4C59D"/>
+                                    <rect x="436" y="142" width="86" height="11" rx="5.5" fill="#7A5230"/>
+                                    <rect x="436" y="162" width="66" height="8" rx="4" fill="#B79E82"/>
+                                    <rect x="436" y="180" width="76" height="8" rx="4" fill="#CDB79E"/>
+
+                                    <rect x="76" y="274" width="152" height="56" rx="12" fill="#FBF6EE" stroke="#E6D7C4"/>
+                                    <rect x="92" y="292" width="44" height="8" rx="4" fill="#8B5E3C"/>
+                                    <rect x="92" y="308" width="88" height="7" rx="3.5" fill="#D2BFA8"/>
+                                    <rect x="244" y="274" width="152" height="56" rx="12" fill="#FBF6EE" stroke="#E6D7C4"/>
+                                    <rect x="260" y="292" width="44" height="8" rx="4" fill="#8B5E3C"/>
+                                    <rect x="260" y="308" width="88" height="7" rx="3.5" fill="#D2BFA8"/>
+                                    <rect x="412" y="274" width="152" height="56" rx="12" fill="#FBF6EE" stroke="#E6D7C4"/>
+                                    <rect x="428" y="292" width="44" height="8" rx="4" fill="#8B5E3C"/>
+                                    <rect x="428" y="308" width="88" height="7" rx="3.5" fill="#D2BFA8"/>
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <div class="badge-row">
+                                <span class="chip chip-web">Web Development</span>
+                                <span class="chip chip-dummy">Contoh proyek</span>
+                            </div>
+                            <h3>Kriya Nusantara — Company Profile &amp; Katalog</h3>
+                            <p>Website profil untuk pengrajin lokal yang menampilkan cerita brand, galeri produk, dan formulir pemesanan dalam tampilan yang ringan dan mudah diperbarui.</p>
+                            <div class="tag-row">
+                                <span class="tag">Company Profile</span>
+                                <span class="tag">Katalog Produk</span>
+                                <span class="tag">Desain Custom</span>
+                            </div>
+                            <a href="https://wa.me/6288989546234?text=Halo%20DigiKarta%2C%20saya%20tertarik%20membuat%20website%20company%20profile%20%26%20katalog%20seperti%20Kriya%20Nusantara" target="_blank" rel="noopener" class="card-link">
+                                Diskusikan proyek serupa
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-6-6l6 6-6 6"/></svg>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section" aria-labelledby="cta-title">
+            <div class="wrap">
+                <div class="cta-panel reveal">
+                    <div>
+                        <h2 id="cta-title">Punya ide proyek yang ingin diwujudkan?</h2>
+                        <p>Ceritakan kebutuhan bisnis Anda. Kami bantu tentukan ruang lingkup, fitur, dan estimasi pengerjaan tanpa biaya konsultasi.</p>
+                    </div>
+                    <div class="cta-actions">
+                        <a href="https://wa.me/6288989546234?text=Halo%20DigiKarta%2C%20saya%20punya%20ide%20proyek%20dan%20ingin%20konsultasi" target="_blank" rel="noopener" class="btn btn-primary">Konsultasi Gratis</a>
+                        <a href="index.html#harga" class="btn btn-secondary">Lihat Paket</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div>
+                    <h3>DigiKarta</h3>
+                    <p>Solusi teknologi untuk UMKM: jasa pembuatan website profesional dengan harga terjangkau.</p>
+                </div>
+                <div>
+                    <h4>Tautan</h4>
+                    <ul>
+                        <li><a href="index.html#home">Beranda</a></li>
+                        <li><a href="index.html#fitur">Fitur</a></li>
+                        <li><a href="index.html#harga">Harga</a></li>
+                        <li><a href="proyek.html" aria-current="page">Proyek</a></li>
+                        <li><a href="index.html#cara-order">Cara Order</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li>Email: halo@digikarta.id</li>
+                        <li>Telp: +62 889-8954-6234</li>
+                        <li>IG: @digikarta.id</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Legal</h4>
+                    <ul>
+                        <li>© 2026 DigiKarta</li>
+                        <li>Garansi revisi &amp; support</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>
+                    <svg fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"/></svg>
+                    Dibuat untuk mendukung UMKM Indonesia.
+                </span>
+                <span>Website cepat, fitur lengkap, mudah dikelola.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const iconOpen = document.getElementById('iconOpen');
+        const iconClose = document.getElementById('iconClose');
+        let mobileOpen = false;
+
+        function onScroll() {
+            navbar.classList.toggle('scrolled', window.scrollY > 20);
+        }
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+
+        function toggleMobileMenu(open) {
+            mobileOpen = open;
+            mobileMenu.classList.toggle('open', open);
+            mobileMenu.toggleAttribute('inert', !open);
+            menuBtn.setAttribute('aria-expanded', String(open));
+            menuBtn.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+            iconOpen.style.display = open ? 'none' : 'block';
+            iconClose.style.display = open ? 'block' : 'none';
+        }
+
+        menuBtn.addEventListener('click', (event) => {
+            event.stopPropagation();
+            toggleMobileMenu(!mobileOpen);
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => toggleMobileMenu(false));
+        });
+
+        document.addEventListener('click', (event) => {
+            if (mobileOpen && !navbar.contains(event.target)) toggleMobileMenu(false);
+        });
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && mobileOpen) {
+                toggleMobileMenu(false);
+                menuBtn.focus();
+            }
+        });
+
+        // Filter kategori: instan, tanpa animasi pada konten
+        const filterButtons = Array.from(document.querySelectorAll('.filter-btn'));
+        const featuredSection = document.getElementById('proyek-unggulan');
+        const cards = Array.from(document.querySelectorAll('.project-card'));
+        const filterResult = document.getElementById('filterResult');
+
+        function applyFilter(category) {
+            let visibleCount = 0;
+
+            cards.forEach(card => {
+                const show = category === 'all' || card.dataset.category === category;
+                card.hidden = !show;
+                if (show) visibleCount += 1;
+            });
+
+            const showFeatured = category === 'all' || featuredSection.dataset.category === category;
+            featuredSection.hidden = !showFeatured;
+            if (showFeatured) visibleCount += 1;
+
+            filterButtons.forEach(btn => {
+                btn.setAttribute('aria-pressed', String(btn.dataset.filter === category));
+            });
+
+            filterResult.textContent = `Menampilkan ${visibleCount} proyek`;
+        }
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => applyFilter(btn.dataset.filter));
+        });
+
+        // Reveal on scroll, hormati preferensi reduced motion
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const revealItems = document.querySelectorAll('.reveal');
+
+        if (!reduceMotion && 'IntersectionObserver' in window) {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+
+            revealItems.forEach(item => observer.observe(item));
+        } else {
+            revealItems.forEach(item => item.classList.add('is-visible'));
+        }
+    </script>
+</body>
+</html>
